@@ -15,6 +15,18 @@
 body{margin:0;background:#F7F8FA}
 h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif;letter-spacing:-0.02em}
 a{color:#0F172A}a:hover{color:#C2410C}
+.pk-card{opacity:0;transform:translateY(24px);animation:pkUp .7s cubic-bezier(.2,.7,.2,1) forwards;transition:transform .25s ease,box-shadow .25s ease}
+.pk-card:hover{transform:translateY(-6px);box-shadow:0 28px 50px -24px rgba(15,23,42,.35)}
+.pk-featured{box-shadow:0 30px 60px -28px rgba(194,65,12,.55)}
+.pk-badge{animation:pkPulse 2.4s ease-in-out infinite}
+.pk-btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:14px 20px;border-radius:12px;font-weight:600;font-size:16px;text-decoration:none;transition:filter .2s,transform .2s}
+.pk-btn:hover{filter:brightness(1.12);transform:translateY(-1px);color:#FFFFFF}
+.pk-btn:focus-visible{outline:3px solid #FDBA74;outline-offset:3px}
+.pk-arrow{transition:transform .2s}.pk-btn:hover .pk-arrow{transform:translateX(4px)}
+details summary::marker{color:#C2410C}
+@keyframes pkUp{to{opacity:1;transform:none}}
+@keyframes pkPulse{0%,100%{box-shadow:0 0 0 0 rgba(194,65,12,.5)}50%{box-shadow:0 0 0 8px rgba(194,65,12,0)}}
+@media (prefers-reduced-motion:reduce){.pk-card,.pk-badge{animation:none;opacity:1;transform:none}}
 </style>
 </head>
 <body>
@@ -40,62 +52,71 @@ a{color:#0F172A}a:hover{color:#C2410C}
 </div>
 </section>
 
-<section id="programas" style="max-width: 1200px; margin: 0 auto; padding: 72px 24px">
-<div style="display: flex; flex-direction: column; gap: 14px; max-width: 720px">
+<section id="programas" style="max-width: 1240px; margin: 0 auto; padding: 80px 24px 72px">
+<div class="pk-head" style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px; max-width: 760px; margin: 0 auto">
 <span style="font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #C2410C">Programas</span>
-<h2 style="margin: 0; font-size: 40px; line-height: 1.12">Dos caminos. Empieza donde estás hoy.</h2>
-<p style="margin: 0; color: #475569; font-size: 17px; line-height: 1.6">Si nunca has vendido, empieza desde casa. Si ya vendes y quieres crecer, construye tu e-commerce. O llévate los dos.</p>
+<h2 style="margin: 0; font-size: 44px; line-height: 1.08">Elige cómo quieres empezar.</h2>
+<p style="margin: 0; color: #475569; font-size: 18px; line-height: 1.6">Si nunca has vendido, empieza desde casa. Si ya vendes, construye tu tienda. Si quieres el camino completo, la academia te lleva de una cosa a la otra.</p>
 </div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px; margin-top: 40px">
-
-<div style="background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 18px">
-<span style="align-self: flex-start; font-size: 12px; font-weight: 600; color: #0F766E; background: #E6F4F2; padding: 6px 10px; border-radius: 999px">Nivel 1 · Para empezar</span>
-<h3 style="margin: 0; font-size: 28px">Vende desde casa</h3>
-<p style="margin: 0; color: #475569; line-height: 1.6">Empieza a vender productos físicos sin tienda y sin experiencia previa.</p>
-<ul style="margin: 0; padding-left: 20px; color: #334155; line-height: 1.9">
-<li>Elegir productos y usar un catálogo</li>
-<li>Vender por WhatsApp, Marketplace y TikTok</li>
-<li>Transmisiones en vivo que venden</li>
-<li>Cerrar ventas, organizar pedidos y entregas</li>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin-top: 52px; align-items: stretch">
+<article class="pk-card" style="animation-delay: .05s; background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 22px; padding: 30px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px">
+<span style="width: 52px; height: 52px; border-radius: 14px; background: #E6F4F2; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg></span>
+<span style="font-size: 12px; font-weight: 600; color: #0F766E; background: #E6F4F2; padding: 6px 10px; border-radius: 999px">Nivel 1 · Desde cero</span>
+</div>
+<div><h3 style="margin: 0 0 8px; font-size: 26px">Vende desde casa</h3><p style="margin: 0; color: #475569; line-height: 1.55">Haz tus primeras ventas por WhatsApp, Marketplace y TikTok, sin tienda y sin experiencia.</p></div>
+<div style="background: #F7F8FA; border-radius: 14px; padding: 16px 18px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 38px; font-weight: 700; line-height: 1">Q[PRECIO]</div><div style="color: #475569; font-size: 14px; margin-top: 6px">Pago único · acceso inmediato</div></div>
+<a class="pk-btn" href="vende-desde-casa.html" style="background: #0F172A; color: #FFFFFF">Quiero empezar <svg class="pk-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 11px; font-size: 15px">
+<li style="display: flex; gap: 10px; align-items: flex-start; color: #334155; line-height: 1.45"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2.4" aria-hidden="true" style="flex-shrink:0;margin-top:2px"><path d="M20 6 9 17l-5-5"/></svg><span>8 módulos en video</span></li>
+<li style="display: flex; gap: 10px; align-items: flex-start; color: #334155; line-height: 1.45"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2.4" aria-hidden="true" style="flex-shrink:0;margin-top:2px"><path d="M20 6 9 17l-5-5"/></svg><span>Plantillas de catálogo y mensajes de venta</span></li>
+<li style="display: flex; gap: 10px; align-items: flex-start; color: #334155; line-height: 1.45"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2.4" aria-hidden="true" style="flex-shrink:0;margin-top:2px"><path d="M20 6 9 17l-5-5"/></svg><span>Precio de alumno con Grupo Wantec</span></li>
+<li style="display: flex; gap: 10px; align-items: flex-start; color: #334155; line-height: 1.45"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2.4" aria-hidden="true" style="flex-shrink:0;margin-top:2px"><path d="M20 6 9 17l-5-5"/></svg><span>[X] meses de comunidad</span></li>
+<li style="display: flex; gap: 10px; align-items: flex-start; color: #64748B; text-decoration: line-through; line-height: 1.45"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" stroke-width="2.2" aria-hidden="true" style="flex-shrink:0;margin-top:2px"><path d="M18 6 6 18M6 6l12 12"/></svg><span>Tienda online y Meta Ads</span></li>
+<li style="display: flex; gap: 10px; align-items: flex-start; color: #64748B; text-decoration: line-through; line-height: 1.45"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" stroke-width="2.2" aria-hidden="true" style="flex-shrink:0;margin-top:2px"><path d="M18 6 6 18M6 6l12 12"/></svg><span>Sesiones en vivo de acompañamiento</span></li>
 </ul>
-<div style="margin-top: auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding-top: 12px; border-top: 1px solid #E5E7EB">
-<span style="font-family: 'Space Grotesk', sans-serif; font-size: 24px; font-weight: 700">Q[PRECIO]</span>
-<a href="vende-desde-casa.html" style="text-decoration: none; background: #0F172A; color: #FFFFFF; padding: 13px 20px; border-radius: 10px; font-weight: 600">Ver el programa</a>
+<details style="margin-top: auto; border-top: 1px solid #E5E7EB; padding-top: 12px"><summary style="cursor: pointer; font-weight: 600; font-size: 14px; color: #0F172A; padding: 4px 0">Ver los 8 módulos</summary><ol style="margin: 8px 0 0; padding-left: 20px; color: #475569; font-size: 14px"><li style="padding: 6px 0; border-top: 1px solid #EEF0F3">Cómo empezar un negocio desde casa</li><li style="padding: 6px 0; border-top: 1px solid #EEF0F3">Elegir productos y usar un catálogo</li><li style="padding: 6px 0; border-top: 1px solid #EEF0F3">Vender por WhatsApp</li><li style="padding: 6px 0; border-top: 1px solid #EEF0F3">Vender en Facebook Marketplace</li><li style="padding: 6px 0; border-top: 1px solid #EEF0F3">TikTok y transmisiones en vivo</li><li style="padding: 6px 0; border-top: 1px solid #EEF0F3">Contenido que genera ventas</li><li style="padding: 6px 0; border-top: 1px solid #EEF0F3">Conseguir clientes y cerrar ventas</li><li style="padding: 6px 0; border-top: 1px solid #EEF0F3">Pedidos, cobros y entregas</li></ol></details>
+</article>
+<article class="pk-card pk-featured" style="animation-delay: .15s; background: #0F172A; color: #FFFFFF; border: 1.5px solid #C2410C; border-radius: 22px; padding: 30px; display: flex; flex-direction: column; gap: 20px; position: relative">
+<span class="pk-badge" style="position: absolute; top: -14px; left: 50%; transform: translateX(-50%); background: #C2410C; color: #FFFFFF; font-size: 12px; font-weight: 700; padding: 7px 14px; border-radius: 999px; white-space: nowrap">Recomendado · Mejor valor</span>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px">
+<span style="width: 52px; height: 52px; border-radius: 14px; background: #1E293B; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="#FDBA74" aria-hidden="true"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg></span>
+<span style="font-size: 12px; font-weight: 600; color: #0F172A; background: #FDBA74; padding: 6px 10px; border-radius: 999px">Nivel 1 + 2 · Ruta completa</span>
 </div>
-</div>
-
-<div style="background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 18px">
-<span style="align-self: flex-start; font-size: 12px; font-weight: 600; color: #1D4ED8; background: #E8EEFC; padding: 6px 10px; border-radius: 999px">Nivel 2 · Para crecer</span>
-<h3 style="margin: 0; font-size: 28px">Construye tu e-commerce</h3>
-<p style="margin: 0; color: #475569; line-height: 1.6">Crea una tienda online profesional y consigue clientes con publicidad.</p>
-<ul style="margin: 0; padding-left: 20px; color: #334155; line-height: 1.9">
-<li>Tienda Shopify y páginas de producto</li>
-<li>Métodos de pago que funcionan en Guatemala</li>
-<li>Píxel de Meta y campañas en Meta Ads</li>
-<li>Métricas, conversión y escalado</li>
+<div><h3 style="margin: 0 0 8px; font-size: 26px">Academia completa</h3><p style="margin: 0; color: #CBD5E1; line-height: 1.55">De tu primera venta desde casa a tu propia tienda online, con acompañamiento en todo el camino.</p></div>
+<div style="background: #1E293B; border-radius: 14px; padding: 16px 18px"><div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 38px; font-weight: 700; line-height: 1">Q[PRECIO]</span><span style="color: #94A3B8; font-size: 15px; text-decoration: line-through">Q[PRECIO SEPARADO]</span></div><div style="color: #FDBA74; font-size: 14px; font-weight: 600; margin-top: 6px">Ahorras Q[AHORRO] · acceso inmediato</div></div>
+<a class="pk-btn" href="academia-completa.html" style="background: #C2410C; color: #FFFFFF">Quiero la academia completa <svg class="pk-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 11px; font-size: 15px">
+<li style="display: flex; gap: 10px; align-items: flex-start; color: #E2E8F0; line-height: 1.45"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5EEAD4" stroke-width="2.4" aria-hidden="true" style="flex-shrink:0;margin-top:2px"><path d="M20 6 9 17l-5-5"/></svg><span>Los 2 programas: 18 módulos</span></li>
+<li style="display: flex; gap: 10px; align-items: flex-start; color: #E2E8F0; line-height: 1.45"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5EEAD4" stroke-width="2.4" aria-hidden="true" style="flex-shrink:0;margin-top:2px"><path d="M20 6 9 17l-5-5"/></svg><span>Todas las plantillas y hojas de cálculo</span></li>
+<li style="display: flex; gap: 10px; align-items: flex-start; color: #E2E8F0; line-height: 1.45"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5EEAD4" stroke-width="2.4" aria-hidden="true" style="flex-shrink:0;margin-top:2px"><path d="M20 6 9 17l-5-5"/></svg><span>Precio de alumno con Grupo Wantec</span></li>
+<li style="display: flex; gap: 10px; align-items: flex-start; color: #E2E8F0; line-height: 1.45"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5EEAD4" stroke-width="2.4" aria-hidden="true" style="flex-shrink:0;margin-top:2px"><path d="M20 6 9 17l-5-5"/></svg><span>[X] meses de comunidad</span></li>
+<li style="display: flex; gap: 10px; align-items: flex-start; color: #E2E8F0; line-height: 1.45"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5EEAD4" stroke-width="2.4" aria-hidden="true" style="flex-shrink:0;margin-top:2px"><path d="M20 6 9 17l-5-5"/></svg><span>Tienda online y Meta Ads</span></li>
+<li style="display: flex; gap: 10px; align-items: flex-start; color: #E2E8F0; line-height: 1.45"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5EEAD4" stroke-width="2.4" aria-hidden="true" style="flex-shrink:0;margin-top:2px"><path d="M20 6 9 17l-5-5"/></svg><span>Sesiones en vivo de acompañamiento</span></li>
 </ul>
-<div style="margin-top: auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding-top: 12px; border-top: 1px solid #E5E7EB">
-<span style="font-family: 'Space Grotesk', sans-serif; font-size: 24px; font-weight: 700">Q[PRECIO]</span>
-<a href="ecommerce.html" style="text-decoration: none; background: #0F172A; color: #FFFFFF; padding: 13px 20px; border-radius: 10px; font-weight: 600">Ver el programa</a>
+<details style="margin-top: auto; border-top: 1px solid #334155; padding-top: 12px"><summary style="cursor: pointer; font-weight: 600; font-size: 14px; color: #FDBA74; padding: 4px 0">Ver los 18 módulos</summary><ol style="margin: 8px 0 0; padding-left: 20px; color: #CBD5E1; font-size: 14px"><li style="padding: 6px 0; border-top: 1px solid #334155">Cómo empezar un negocio desde casa</li><li style="padding: 6px 0; border-top: 1px solid #334155">Elegir productos y usar un catálogo</li><li style="padding: 6px 0; border-top: 1px solid #334155">Vender por WhatsApp</li><li style="padding: 6px 0; border-top: 1px solid #334155">Vender en Facebook Marketplace</li><li style="padding: 6px 0; border-top: 1px solid #334155">TikTok y transmisiones en vivo</li><li style="padding: 6px 0; border-top: 1px solid #334155">Contenido que genera ventas</li><li style="padding: 6px 0; border-top: 1px solid #334155">Conseguir clientes y cerrar ventas</li><li style="padding: 6px 0; border-top: 1px solid #334155">Pedidos, cobros y entregas</li><li style="padding: 6px 0; border-top: 1px solid #334155">Fundamentos del e-commerce</li><li style="padding: 6px 0; border-top: 1px solid #334155">Tu tienda en Shopify</li><li style="padding: 6px 0; border-top: 1px solid #334155">Productos ganadores</li><li style="padding: 6px 0; border-top: 1px solid #334155">Diseño y páginas de producto</li><li style="padding: 6px 0; border-top: 1px solid #334155">Métodos de pago para Guatemala</li><li style="padding: 6px 0; border-top: 1px solid #334155">Píxel de Meta</li><li style="padding: 6px 0; border-top: 1px solid #334155">Campañas en Meta Ads</li><li style="padding: 6px 0; border-top: 1px solid #334155">Métricas</li><li style="padding: 6px 0; border-top: 1px solid #334155">Optimizar conversiones</li><li style="padding: 6px 0; border-top: 1px solid #334155">Escalar ventas</li></ol></details>
+</article>
+<article class="pk-card" style="animation-delay: .25s; background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 22px; padding: 30px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px">
+<span style="width: 52px; height: 52px; border-radius: 14px; background: #E8EEFC; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1D4ED8" stroke-width="2" aria-hidden="true"><path d="M3 4h2l2.4 11.2a1 1 0 0 0 1 .8h9.4a1 1 0 0 0 1-.8L21 8H6.2"/><circle cx="9.5" cy="20" r="1.4"/><circle cx="17.5" cy="20" r="1.4"/></svg></span>
+<span style="font-size: 12px; font-weight: 600; color: #1D4ED8; background: #E8EEFC; padding: 6px 10px; border-radius: 999px">Nivel 2 · Para crecer</span>
 </div>
-</div>
-
-<div style="background: #0F172A; color: #FFFFFF; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 18px">
-<span style="align-self: flex-start; font-size: 12px; font-weight: 600; color: #0F172A; background: #FDBA74; padding: 6px 10px; border-radius: 999px">Mejor valor</span>
-<h3 style="margin: 0; font-size: 28px">Academia completa</h3>
-<p style="margin: 0; color: #CBD5E1; line-height: 1.6">Los dos programas, de la primera venta a tu propia tienda, más la comunidad incluida.</p>
-<ul style="margin: 0; padding-left: 20px; color: #E2E8F0; line-height: 1.9">
-<li>Vende desde casa + Construye tu e-commerce</li>
-<li>[X] meses de comunidad incluidos</li>
-<li>Precios directos de importador</li>
-<li>Sesiones en vivo de acompañamiento</li>
+<div><h3 style="margin: 0 0 8px; font-size: 26px">Construye tu e-commerce</h3><p style="margin: 0; color: #475569; line-height: 1.55">Crea tu tienda Shopify, conecta pagos y consigue clientes con Meta Ads.</p></div>
+<div style="background: #F7F8FA; border-radius: 14px; padding: 16px 18px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 38px; font-weight: 700; line-height: 1">Q[PRECIO]</div><div style="color: #475569; font-size: 14px; margin-top: 6px">Pago único · acceso inmediato</div></div>
+<a class="pk-btn" href="ecommerce.html" style="background: #0F172A; color: #FFFFFF">Quiero mi tienda <svg class="pk-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 11px; font-size: 15px">
+<li style="display: flex; gap: 10px; align-items: flex-start; color: #334155; line-height: 1.45"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2.4" aria-hidden="true" style="flex-shrink:0;margin-top:2px"><path d="M20 6 9 17l-5-5"/></svg><span>10 módulos en video</span></li>
+<li style="display: flex; gap: 10px; align-items: flex-start; color: #334155; line-height: 1.45"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2.4" aria-hidden="true" style="flex-shrink:0;margin-top:2px"><path d="M20 6 9 17l-5-5"/></svg><span>Plantillas de páginas de producto</span></li>
+<li style="display: flex; gap: 10px; align-items: flex-start; color: #334155; line-height: 1.45"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2.4" aria-hidden="true" style="flex-shrink:0;margin-top:2px"><path d="M20 6 9 17l-5-5"/></svg><span>Guía de pagos en Guatemala</span></li>
+<li style="display: flex; gap: 10px; align-items: flex-start; color: #334155; line-height: 1.45"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2.4" aria-hidden="true" style="flex-shrink:0;margin-top:2px"><path d="M20 6 9 17l-5-5"/></svg><span>Precio de alumno con Grupo Wantec</span></li>
+<li style="display: flex; gap: 10px; align-items: flex-start; color: #334155; line-height: 1.45"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2.4" aria-hidden="true" style="flex-shrink:0;margin-top:2px"><path d="M20 6 9 17l-5-5"/></svg><span>[X] meses de comunidad</span></li>
+<li style="display: flex; gap: 10px; align-items: flex-start; color: #64748B; text-decoration: line-through; line-height: 1.45"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" stroke-width="2.2" aria-hidden="true" style="flex-shrink:0;margin-top:2px"><path d="M18 6 6 18M6 6l12 12"/></svg><span>Sesiones en vivo de acompañamiento</span></li>
 </ul>
-<div style="margin-top: auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding-top: 12px; border-top: 1px solid #334155">
-<span style="font-family: 'Space Grotesk', sans-serif; font-size: 24px; font-weight: 700">Q[PRECIO]</span>
-<a href="academia-completa.html" style="text-decoration: none; background: #C2410C; color: #FFFFFF; padding: 13px 20px; border-radius: 10px; font-weight: 600">Ver la academia</a>
+<details style="margin-top: auto; border-top: 1px solid #E5E7EB; padding-top: 12px"><summary style="cursor: pointer; font-weight: 600; font-size: 14px; color: #0F172A; padding: 4px 0">Ver los 10 módulos</summary><ol style="margin: 8px 0 0; padding-left: 20px; color: #475569; font-size: 14px"><li style="padding: 6px 0; border-top: 1px solid #EEF0F3">Fundamentos del e-commerce</li><li style="padding: 6px 0; border-top: 1px solid #EEF0F3">Tu tienda en Shopify</li><li style="padding: 6px 0; border-top: 1px solid #EEF0F3">Productos ganadores</li><li style="padding: 6px 0; border-top: 1px solid #EEF0F3">Diseño y páginas de producto</li><li style="padding: 6px 0; border-top: 1px solid #EEF0F3">Métodos de pago para Guatemala</li><li style="padding: 6px 0; border-top: 1px solid #EEF0F3">Píxel de Meta</li><li style="padding: 6px 0; border-top: 1px solid #EEF0F3">Campañas en Meta Ads</li><li style="padding: 6px 0; border-top: 1px solid #EEF0F3">Métricas</li><li style="padding: 6px 0; border-top: 1px solid #EEF0F3">Optimizar conversiones</li><li style="padding: 6px 0; border-top: 1px solid #EEF0F3">Escalar ventas</li></ol></details>
+</article>
 </div>
-</div>
-
+<div style="margin-top: 40px; background: #F1F3F6; border-radius: 18px; padding: 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px">
+<div style="display: flex; gap: 12px; align-items: flex-start"><span style="width: 40px; height: 40px; border-radius: 10px; background: #FFFFFF; border: 1px solid #E5E7EB; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0F172A" stroke-width="2" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.2 8 9 4.6-.8 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span><div><div style="font-weight: 600; font-size: 15px">Garantía de [X] días</div><div style="color: #475569; font-size: 14px; line-height: 1.45">Si no es para ti, te devolvemos tu dinero.</div></div></div><div style="display: flex; gap: 12px; align-items: flex-start"><span style="width: 40px; height: 40px; border-radius: 10px; background: #FFFFFF; border: 1px solid #E5E7EB; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0F172A" stroke-width="2" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span><div><div style="font-weight: 600; font-size: 15px">Pago seguro</div><div style="color: #475569; font-size: 14px; line-height: 1.45">Procesado por Hotmart.</div></div></div><div style="display: flex; gap: 12px; align-items: flex-start"><span style="width: 40px; height: 40px; border-radius: 10px; background: #FFFFFF; border: 1px solid #E5E7EB; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0F172A" stroke-width="2" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span><div><div style="font-weight: 600; font-size: 15px">Acceso inmediato</div><div style="color: #475569; font-size: 14px; line-height: 1.45">Empiezas el mismo día.</div></div></div><div style="display: flex; gap: 12px; align-items: flex-start"><span style="width: 40px; height: 40px; border-radius: 10px; background: #FFFFFF; border: 1px solid #E5E7EB; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0F172A" stroke-width="2" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg></span><div><div style="font-weight: 600; font-size: 15px">Dudas por WhatsApp</div><div style="color: #475569; font-size: 14px; line-height: 1.45">Te ayudamos a elegir.</div></div></div>
 </div>
 </section>
 
