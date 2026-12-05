@@ -494,3 +494,32 @@ a { color: var(--sky-deep); } a:hover { color: var(--ink); }
 .plan .btn, .offer__box .btn, .buybar .btn { text-transform: uppercase; letter-spacing: .04em; }
 .nav { gap: 22px; }
 @media (max-width: 1320px) { .header__actions .btn--ghost { display: none; } }
+
+/* ---------- Accesos rápidos tipo tienda ---------- */
+.quick { width: 100%; max-width: 1120px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.quick__item { display: flex; align-items: center; gap: 14px; background: #fff; color: var(--ink); text-decoration: none; border: 1.5px solid var(--line); border-radius: 18px; padding: 16px 16px 16px 14px; box-shadow: 0 14px 30px -24px rgba(3,105,161,.6); transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; }
+.quick__item:hover { color: var(--ink); transform: translateY(-3px); border-color: var(--sky); box-shadow: 0 20px 36px -22px rgba(3,105,161,.6); }
+.quick__icon { width: 50px; height: 50px; border-radius: 14px; background: var(--sky-soft); color: var(--sky-deep); display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.quick__text { display: flex; flex-direction: column; min-width: 0; flex: 1; }
+.quick__text small { font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--sky-deep); }
+.quick__text strong { font-family: var(--display); font-size: 17px; line-height: 1.2; }
+.quick__text em { font-style: normal; font-size: 14px; color: var(--muted); }
+.quick__go { width: 38px; height: 38px; border-radius: 999px; background: var(--sky); color: var(--ink); display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; transition: transform .2s ease; }
+.quick__item:hover .quick__go { transform: translateX(3px); }
+.quick__item:hover .quick__go .arrow { transform: none; }
+.quick__wa { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 18px; border-radius: 999px; background: #fff; border: 1.5px solid var(--sky); color: var(--ink); font-weight: 600; font-size: 15px; text-decoration: none; }
+.quick__wa:hover { background: var(--sky-soft); color: var(--ink); }
+
+/* Beneficios como chips */
+.trust-strip .chips { list-style: none; margin: 0 auto; padding: 22px 20px; max-width: var(--container); display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.trust-strip .chips li { display: inline-flex; align-items: center; gap: 10px; background: var(--sky-soft); border-radius: 999px; padding: 7px 16px 7px 7px; font-size: 14px; font-weight: 600; color: var(--ink); }
+.chip-ico { width: 32px; height: 32px; border-radius: 999px; background: #fff; color: var(--sky-deep); display: inline-flex; align-items: center; justify-content: center; }
+.trust-strip .chips svg { color: var(--sky-deep); }
+
+@media (max-width: 900px) { .quick { grid-template-columns: 1fr; padding: 0 20px; gap: 10px; } }
+@media (max-width: 640px) {
+  .hero--banner .trust-strip { display: block; }
+  .trust-strip .chips { justify-content: flex-start; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding: 18px 20px; }
+  .chips::-webkit-scrollbar { display: none; }
+  .trust-strip .chips li { flex-shrink: 0; }
+}
