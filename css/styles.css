@@ -344,3 +344,29 @@ body.has-buybar .wa-fab { bottom: 96px; }
   .reveal { opacity: 1; transform: none; transition: none; }
   .btn, .plan { transition: none; }
 }
+
+/* ---------- Foto de portada ---------- */
+.photo-card { position: relative; width: 100%; max-width: 440px; margin: 0 auto; padding: 18px; }
+.photo-card__back { position: absolute; inset: 44px 0 0 34px; border-radius: 32px; background: linear-gradient(135deg, #DE2910, #C2410C); transform: rotate(4deg); opacity: .9; }
+.photo-card__frame { position: relative; margin: 0; border-radius: 28px; overflow: hidden; border: 1px solid rgba(255,255,255,.18); box-shadow: 0 40px 80px -30px rgba(0,0,0,.8); }
+.photo-card__frame img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 20%; }
+.photo-card__frame figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 70px 22px 20px; background: linear-gradient(transparent, rgba(11,18,32,.94)); }
+.photo-card__frame figcaption strong { display: block; font-family: var(--display); font-size: 22px; }
+.photo-card__frame figcaption span { color: #CBD5E1; font-size: 14px; }
+.float-tag { position: absolute; display: flex; align-items: center; gap: 10px; background: #fff; color: var(--ink); border-radius: 14px; padding: 11px 14px; box-shadow: 0 20px 40px -18px rgba(0,0,0,.6); animation: float 5s ease-in-out infinite; }
+.float-tag strong { display: block; font-size: 14px; }
+.float-tag span { font-size: 12px; color: var(--muted); }
+.float-tag--a { top: 46px; left: -22px; }
+.float-tag--b { bottom: 120px; right: -18px; animation-delay: 1.2s; }
+@keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+@media (max-width: 900px) { .photo-card { max-width: 380px; } .float-tag--a { left: 0; } .float-tag--b { right: 0; } }
+@media (max-width: 420px) { .float-tag--b { display: none; } }
+@media (prefers-reduced-motion: reduce) { .float-tag { animation: none; } }
+@media (max-width: 900px) {
+  .photo-card { max-width: 330px; }
+  .photo-card__frame img { aspect-ratio: 1 / 1; }
+  .photo-card__back { inset: 36px 6px 0 26px; }
+  .hero__stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+  .stat__value { font-size: 18px; }
+  .stat__label { font-size: 12.5px; }
+}
