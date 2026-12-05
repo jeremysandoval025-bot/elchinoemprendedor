@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jeremysandoval025-bot.github.io/elchinoemprendedor/sitemap.xml
