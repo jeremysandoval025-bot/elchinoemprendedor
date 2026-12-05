@@ -523,3 +523,10 @@ a { color: var(--sky-deep); } a:hover { color: var(--ink); }
   .chips::-webkit-scrollbar { display: none; }
   .trust-strip .chips li { flex-shrink: 0; }
 }
+.hero-ctas-bottom { display: flex; justify-content: center; padding-top: 8px; padding-bottom: 40px; }
+.hero--banner .hero-banner { padding-bottom: 24px; }
+.hero--banner .trust-strip { border-top: 0; background: transparent; }
+.trust-strip .chips li { background: #fff; }
+.chip-ico { background: var(--sky-soft); }
+@media (min-width: 641px) { .hero--banner .trust-strip { display: block; } }
+@media (max-width: 640px) { .hero-ctas-bottom { padding: 4px 0 32px; } .hero--banner .hero-banner { padding-bottom: 8px; } }
