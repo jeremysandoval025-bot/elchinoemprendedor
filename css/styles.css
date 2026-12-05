@@ -381,3 +381,116 @@ body.has-buybar .wa-fab { bottom: 96px; }
   .hero-banner__ctas { flex-direction: column; align-items: stretch; width: 100%; padding: 0 20px; }
 }
 @media (min-width: 641px) { .hero--banner .trust-strip { display: none; } }
+
+/* =========================================================
+   TEMA BLANCO Y CELESTE (solo dos colores, letras negras)
+   ========================================================= */
+:root {
+  --ink: #0A0A0A; --ink-2: #1F2937; --muted: #3F3F46; --line: #D6EEF9;
+  --bg: #FFFFFF; --sky: #38BDF8; --sky-soft: #E0F4FD; --sky-deep: #0369A1;
+  --brand: #0369A1; --brand-soft: #E0F4FD;
+}
+body { background: #fff; color: var(--ink); }
+a { color: var(--sky-deep); } a:hover { color: var(--ink); }
+.muted { color: var(--muted) !important; }
+.eyebrow, .section--dark .eyebrow { color: var(--sky-deep) !important; }
+.section-head p, .section--dark .section-head p { color: var(--muted); }
+
+/* Botones: celeste con letras negras */
+.btn--primary, .btn--teal, .btn--blue, .btn--wa, .btn--gold, .btn { --bg: var(--sky); --fg: var(--ink); }
+.btn--primary { background: var(--sky); box-shadow: 0 12px 26px -14px rgba(3,105,161,.55); }
+.btn:hover { --fg: var(--ink); color: var(--ink); filter: brightness(1.05); }
+.btn--ghost, .btn--ghost-light { --bg: #fff; --fg: var(--ink); box-shadow: inset 0 0 0 1.5px var(--sky); }
+.btn--ghost:hover, .btn--ghost-light:hover { --bg: var(--sky-soft); box-shadow: inset 0 0 0 1.5px var(--sky); }
+.btn--wa, .btn--teal, .btn--blue, .btn--gold { box-shadow: 0 12px 26px -14px rgba(3,105,161,.55); }
+
+/* Barra superior y cabecera */
+.topbar { background: var(--sky); color: var(--ink); }
+.topbar__track span::before { color: #fff; }
+.header { background: rgba(255,255,255,.95); }
+.brand__sub { color: var(--sky-deep); }
+.nav__link:hover, .nav__link[aria-current="page"] { color: var(--ink); border-color: var(--sky); }
+
+/* Secciones que antes eran oscuras → celeste suave */
+.hero, .course-hero, .section--dark { background: var(--sky-soft); color: var(--ink); }
+.hero::before, .course-hero::before { display: none; }
+.section--white { background: #fff; border-color: var(--line); }
+.card, .faq details, .compare, .module, .who { border-color: var(--line); }
+.card__icon, .tick { background: var(--sky-soft); color: var(--sky-deep); }
+.hero-banner__img { border-color: var(--line); box-shadow: 0 30px 60px -36px rgba(3,105,161,.45); }
+.trust-strip { background: #fff; border-color: var(--line); }
+.trust-strip ul { color: var(--ink); }
+.trust-strip svg, .assurance svg { color: var(--sky-deep); }
+.assurance { color: var(--muted); }
+
+/* Tarjetas de programas */
+.plan { border: 1.5px solid var(--line); box-shadow: 0 24px 50px -34px rgba(3,105,161,.45); }
+.plan__head, .plan--teal .plan__head, .plan--blue .plan__head, .plan--red .plan__head { background: var(--sky); color: var(--ink); }
+.plan__head p { color: var(--ink-2); }
+.plan__tag, .plan--red .plan__tag { background: #fff; color: var(--ink); }
+.plan, .plan--teal, .plan--blue, .plan--red { --c: var(--sky-deep); }
+.checks .bonus svg { color: var(--sky-deep); }
+.rail-btn { background: #fff; color: var(--ink); border-color: var(--sky); }
+.dot { background: #BAE6FD; } .dot.is-active { background: var(--sky-deep); }
+.compare thead th { background: var(--sky-soft); }
+.compare .yes { color: var(--sky-deep); }
+.step__num { color: var(--sky-deep); }
+.supplier__sign::before { background: var(--sky); }
+.mini { background: var(--sky-soft); }
+.faq details[open] { border-color: var(--sky); }
+.faq summary::after { color: var(--sky-deep); }
+
+/* Comunidad */
+.split ul { color: var(--ink-2); }
+.panel-dark { background: #fff; border-color: var(--line); color: var(--ink); }
+.panel-dark p { color: var(--muted); }
+
+/* Llamado final */
+.cta-band { background: var(--sky); color: var(--ink); }
+.cta-band p { color: var(--ink-2); }
+.cta-band .btn { --bg: #fff; }
+
+/* Pie */
+.footer { background: var(--sky-soft); color: var(--muted); border-top: 1px solid var(--line); }
+.footer h4, .footer .brand { color: var(--ink); }
+.footer a { color: var(--ink-2); } .footer a:hover { color: var(--sky-deep); }
+.footer__bottom { border-color: var(--line); }
+
+/* WhatsApp flotante */
+.wa-fab { background: var(--sky); color: var(--ink); box-shadow: 0 14px 30px -10px rgba(3,105,161,.6); animation: none; }
+.wa-fab:hover { color: var(--ink); }
+
+/* Página de curso */
+.course-hero__lead, .hero-price .price__per { color: var(--ink-2); }
+.hero-price .price__note, .ticks { color: var(--muted); }
+.ticks li::before { color: var(--sky-deep); }
+.level { background: var(--sky); color: var(--ink); }
+.summary-card { background: #fff; border-color: var(--line); }
+.summary-card .person span, .fact small { color: var(--muted); }
+.summary-card .person img { border-color: var(--sky); }
+.fact { background: var(--sky-soft); }
+.module__num { color: var(--sky-deep); }
+.offer { border-color: var(--line); box-shadow: 0 30px 60px -40px rgba(3,105,161,.5); }
+.offer__box { background: var(--sky-soft); color: var(--ink); }
+.offer__box .price__per, .offer__box .price__note { color: var(--muted); }
+.offer__box a.link { color: var(--sky-deep); }
+.offer__box .btn--primary { box-shadow: 0 12px 26px -14px rgba(3,105,161,.55); }
+.secure { color: var(--muted); }
+.guarantee { background: #fff; border: 1px solid var(--line); }
+.guarantee svg { color: var(--sky-deep); }
+.note { background: #fff; border: 1px solid var(--line); }
+.note a { color: var(--sky-deep); }
+.badge-bonus { background: var(--sky-soft); color: var(--sky-deep); }
+.stack .tick { background: var(--sky-soft); color: var(--sky-deep); }
+.mentor { background: var(--sky-soft); color: var(--ink); }
+.mentor__steps div { background: #fff; }
+.mentor__steps b { color: var(--sky-deep); }
+.buybar { background: rgba(255,255,255,.97); border-top: 1px solid var(--line); box-shadow: 0 -10px 30px -20px rgba(3,105,161,.5); }
+.buybar__inner { color: var(--ink); }
+.buybar small { color: var(--muted); }
+/* Estilo de tienda: barra y menú en mayúsculas */
+.topbar { text-transform: uppercase; letter-spacing: .06em; font-weight: 700; }
+.nav__link { text-transform: uppercase; letter-spacing: .04em; font-size: 14px; }
+.plan .btn, .offer__box .btn, .buybar .btn { text-transform: uppercase; letter-spacing: .04em; }
+.nav { gap: 22px; }
+@media (max-width: 1320px) { .header__actions .btn--ghost { display: none; } }
