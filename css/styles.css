@@ -370,3 +370,14 @@ body.has-buybar .wa-fab { bottom: 96px; }
   .stat__value { font-size: 18px; }
   .stat__label { font-size: 12.5px; }
 }
+
+/* ---------- Portada con banner ---------- */
+.hero-banner { position: relative; display: flex; flex-direction: column; align-items: center; gap: 28px; padding-top: 40px; padding-bottom: 44px; }
+.hero-banner__img { width: 100%; max-width: 1120px; height: auto; border-radius: 24px; border: 1px solid rgba(255,255,255,.12); box-shadow: 0 40px 80px -36px rgba(0,0,0,.9); }
+.hero-banner__ctas { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+@media (max-width: 640px) {
+  .hero-banner { padding: 0 0 28px; gap: 22px; }
+  .hero-banner__img { border-radius: 0; border: 0; box-shadow: none; }
+  .hero-banner__ctas { flex-direction: column; align-items: stretch; width: 100%; padding: 0 20px; }
+}
+@media (min-width: 641px) { .hero--banner .trust-strip { display: none; } }
