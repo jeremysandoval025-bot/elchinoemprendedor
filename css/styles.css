@@ -530,3 +530,7 @@ a { color: var(--sky-deep); } a:hover { color: var(--ink); }
 .chip-ico { background: var(--sky-soft); }
 @media (min-width: 641px) { .hero--banner .trust-strip { display: block; } }
 @media (max-width: 640px) { .hero-ctas-bottom { padding: 4px 0 32px; } .hero--banner .hero-banner { padding-bottom: 8px; } }
+/* WhatsApp flotante: aparece solo cuando el cliente ya leyó la información */
+.wa-fab { opacity: 0; transform: translateY(20px) scale(.9); pointer-events: none; transition: opacity .3s ease, transform .3s ease; }
+.wa-fab.is-visible { opacity: 1; transform: none; pointer-events: auto; }
+.no-js .wa-fab { opacity: 1; transform: none; pointer-events: auto; }

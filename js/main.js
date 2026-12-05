@@ -84,6 +84,17 @@
     update();
   });
 
+  // WhatsApp flotante: se muestra al llegar a los programas o a la inscripción
+  var fab = document.querySelector('[data-wa-fab]');
+  var after = document.querySelector(document.body.getAttribute('data-wa-after') || '#programas');
+  function fabCheck() {
+    if (!fab) return;
+    var show = !after || after.getBoundingClientRect().top < window.innerHeight * 0.6;
+    fab.classList.toggle('is-visible', show);
+  }
+  window.addEventListener('scroll', fabCheck, { passive: true });
+  fabCheck();
+
   // Año del pie
   var year = document.querySelector('[data-year]');
   if (year) year.textContent = new Date().getFullYear();
